@@ -73,6 +73,6 @@ Use a standard Python 3 runtime without GPU. Notebook 4 takes about 2 to 4 hours
 
 ## Use of generative AI
 
-- Claude was used to add notes and to write this README. 
-- Gemini was used to check errors/code, suggest code, rewrite code.
-- All scores in the report come from my own runs in Google Colab. The full declaration is in Section 1.3 of the report.
+Claude was used to add notes and to write this README.
+Gemini was used to check errors/code, suggest code, rewrite code.
+All scores in the report come from my own runs in Google Colab. The full declaration is in Section 1.3 of the report.
