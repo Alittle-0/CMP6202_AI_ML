@@ -21,7 +21,7 @@ Set B looks better because of data leakage: the same people are in the training 
 
 ## Data
 
-HAR70+ (Logacjov and Ustad, 2023), UCI Machine Learning Repository, licence CC BY 4.0: https://doi.org/10.24432/C5CW3D
+HAR70+ (Logacjov and Ustad, 2023), UCI Machine Learning Repository, licence CC BY 4.0: [Link dataset](https://archive.ics.uci.edu/dataset/780/har70)
 
 The data are not stored in this repository. Download them from the link above; there is one CSV file per participant (501 to 518).
 
